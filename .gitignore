@@ -1,0 +1,22 @@
+# course config files
+*.yaml
+
+# gradle
+.gradle/
+build
+
+
+# idea config
+.idea
+
+# old stages
+/Introduction to LangChain/*
+!/Introduction to LangChain/task/
+/Introduction to LangChain/task/*
+!/Introduction to LangChain/task/planets
+!/Introduction to LangChain/task/main.py
+!/Introduction to LangChain/task/LLM_Interfaces_and_Prompting.py
+!/Introduction to LangChain/task/working_with_data.py
+!/Introduction to LangChain/task/stage3_working_with_data.py
+!/Introduction to LangChain/task/using_tools.py
+!/Introduction to LangChain/task/stage4_using_tools.py
